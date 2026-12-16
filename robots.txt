@@ -1,0 +1,6 @@
+# Libera todos os buscadores (Google, Bing etc.) para ler o site inteiro
+User-agent: *
+Allow: /
+
+# Mapa do site
+Sitemap: https://www.elitecararuja.com.br/sitemap.xml
